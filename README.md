@@ -5,7 +5,8 @@ The notebook processes sensor readings, explores patterns, and builds a predicti
 
 ## 📂 Project Structure
 - `Anomaly_Detection_Using_Sensor_Data.ipynb` – Main Jupyter Notebook containing data preprocessing, exploratory data analysis, model training, and evaluation.
-- `data/` – Folder containing sensor datasets (if included).
+- `train.parquet` – Folder containing training dataset.
+- `test.parquet` – Folder containing testing dataset.
 - `requirements.txt` – List of Python dependencies for running the project.
 
 ## 📊 Features
